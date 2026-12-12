@@ -397,3 +397,26 @@ button {
         transition: none;
     }
 }
+
+
+/* ---------- Keyboard focus styles (all pages) ---------- */
+
+/* A thick outline shows keyboard users which element has focus.
+   :focus-visible only applies when focus comes from the keyboard,
+   so mouse clicks don't show the outline. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #1d428a;
+    outline-offset: 2px;
+}
+
+/* The blue outline would be hard to see on the dark navy header and
+   footer, so links there (and the skip link, which appears over the
+   header) get a white outline instead */
+.site-header a:focus-visible,
+footer a:focus-visible,
+.skip-link:focus-visible {
+    outline-color: #ffffff;
+}
